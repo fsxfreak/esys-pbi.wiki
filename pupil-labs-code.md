@@ -16,4 +16,4 @@ tcp://127.0.0.1:40711
 tcp://127.0.0.1:35291
 ```
 
-These IPC urls are created from `zmq.Context()
+These IPC urls are created from `zmq.Context()`
