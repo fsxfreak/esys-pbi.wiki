@@ -2,6 +2,8 @@ Welcome to the esys-pbi wiki!
 
 # pupil labs notes
 
+See [pupil-labs-code](pupil-labs-code) for coding notes
+
 ## webcam information
 output from `dmesg`, so we're using a *Microsoft LifeCam HD-6000*.
 ```bash
