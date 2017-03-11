@@ -83,5 +83,7 @@ b'\x88\xa5topic\xa5pupil\xaaconfidence\xcb?\xf0\x00\x00\x00\x00\x00\x00\xa7ellip
 have problems with decoding the string starting with `\x88`, as `\x88` is not a valid start character.
 update: payload is a msgpack serialized string. https://github.com/pupil-labs/pupil/blob/master/pupil_src/shared_modules/zmq_tools.py#L114
 
+fixed here: https://github.com/fsxfreak/esys-pbi/blob/b1fd199564a962e3b3baa76925c35082f0977fe4/src/pupil/listen.py#L25
+
 ##### detector algorithm
 see here https://github.com/pupil-labs/pupil/blob/master/pupil_src/capture/pupil_detectors/detect_2d.hpp#L74
