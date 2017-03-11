@@ -10,7 +10,7 @@ print(ipc_pub_url)
 print(ipc_sub_url)                                                          
 print(ipc_push_url)                                                         
 
-
+# urls change everytime.
 tcp://127.0.0.1:39545
 tcp://127.0.0.1:40711
 tcp://127.0.0.1:35291
