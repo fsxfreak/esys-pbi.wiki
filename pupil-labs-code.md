@@ -79,8 +79,9 @@ b'\x88\xa5topic\xa5pupil\xaaconfidence\xcb?\xee\xddZ\xeft({\xa7ellipse\x83\xa6ce
 b'pupil.0'
 b'\x88\xa5topic\xa5pupil\xaaconfidence\xcb?\xf0\x00\x00\x00\x00\x00\x00\xa7ellipse\x83\xa6center\x92\xcb@~0c\xe0\x00\x00\x00\xcb@n~\xbb\xc0\x00\x00\x00\xa4axes\x92\xcb@;\xb0(\x80\x00\x00\x00\xcb@Hl0 \x00\x00\x00\xa5angle\xcb@U#@ \x00\x00\x00\xa8diameter\xcb@Hl0 \x00\x00\x00\xa8norm_pos\x92\xcb?\xe8&\xb6L\xcc\xcc\xcd\xcb?\xdfx\xd1UUUV\xa9timestamp\xcb@\xd1\x13\x16\xd1mZ\xf7\xa6method\xa62d c++\xa2id\x00'
 ```
-
+##### decoding
 have problems with decoding the string starting with `\x88`, as `\x88` is not a valid start character.
+update: payload is a msgpack serialized string. https://github.com/pupil-labs/pupil/blob/master/pupil_src/shared_modules/zmq_tools.py#L114
 
 ##### detector algorithm
 see here https://github.com/pupil-labs/pupil/blob/master/pupil_src/capture/pupil_detectors/detect_2d.hpp#L74
