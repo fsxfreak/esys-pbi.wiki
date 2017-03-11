@@ -17,7 +17,7 @@ tcp://127.0.0.1:35291
 ```
 These IPC urls are created from `zmq.Context()`
 
-`main()` _publishes_ on `ipc_sub_url`, _subscribes_ on `ipc_pub_url`, and _pulls_ on `ipc_push_url`. Therefore their naming convention is from the perspective of the client processes (the publishers), not the server (the [intermediary](https://netmq.readthedocs.io/en/latest/xpub-xsub/)). Therefore we should subscribe to `ipc_pub_url`, and pull from `ipc_push_url`.
+`main()` _publishes_ on `ipc_sub_url`, _subscribes_ on `ipc_pub_url`, and _pulls_ on `ipc_push_url`. Therefore their naming convention is from the perspective of the client processes (the publishers), not the server (the [intermediary](https://netmq.readthedocs.io/en/latest/xpub-xsub/)). Therefore we should subscribe to `ipc_sub_url`.
 
 ## eye.py 
 reference https://github.com/pupil-labs/pupil/blob/master/pupil_src/capture/eye.py#L44
