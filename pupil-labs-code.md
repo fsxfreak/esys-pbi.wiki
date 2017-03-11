@@ -69,3 +69,6 @@ pupil.0 {'topic': 'pupil', 'confidence': 0.844245287361561, 'ellipse': {'center'
 pupil.0 {'topic': 'pupil', 'confidence': 0.8932404919338338, 'ellipse': {'center': (492.34053802490234, 192.73290252685547), 'axes': (89.91947937011719, 102.31194305419922), 'angle': 142.77885437011722}, 'diameter': 102.31194305419922, 'norm_pos': (0.76928209066391, 0.5984731197357178), 'timestamp': 14313.035021806, 'method': '2d c++', 'id': 0}
 pupil.0 {'topic': 'pupil', 'confidence': 0.8921706622563372, 'ellipse': {'center': (491.8279724121094, 192.77881622314453), 'axes': (89.3835220336914, 102.34571838378906), 'angle': 140.5278472900391}, 'diameter': 102.34571838378906, 'norm_pos': (0.7684812068939209, 0.5983774662017822), 'timestamp': 14313.067018182, 'method': '2d c++', 'id': 0}
 ```
+
+##### detector algorithm
+see here https://github.com/pupil-labs/pupil/blob/master/pupil_src/capture/pupil_detectors/detect_2d.hpp#L74
